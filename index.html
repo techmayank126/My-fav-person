@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7f3">
+  <meta name="description" content="A heartfelt tribute to someone who became family by heart.">
+  <title>Mumma | A Little Place in My Heart</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- FLOATING PETALS -->
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+  <!-- INTRO SCREEN -->
+  <div class="intro-screen" id="introScreen">
+    <div class="intro-glow"></div>
+    <div class="intro-content">
+      <span class="intro-flower">✿</span>
+      <p class="intro-kicker">A little something from my heart</p>
+      <h1>For you,<br><em>Mumma.</em></h1>
+      <p class="intro-description">
+        Some people enter our lives in the most unexpected ways
+        and become a part of our hearts forever.
+      </p>
+
+      <div class="envelope" id="envelope" role="button"
+           tabindex="0" aria-label="Open your letter">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter">
+          <span>To my dearest Mumma</span>
+          <span class="letter-heart">♡</span>
+        </div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-seal">♡</div>
+      </div>
+
+      <button class="open-letter-btn" id="openLetter">
+        Open your little surprise <span>♡</span>
+      </button>
+      <p class="intro-footnote">Made with love, just for you</p>
+    </div>
+  </div>
+
+  <!-- MAIN WEBSITE -->
+  <div class="site-wrapper" id="siteWrapper">
+
+    <!-- NAVIGATION -->
+    <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="#home" class="brand">For Mumma<span>♡</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#story" class="nav-link">Our story</a></li>
+          <li><a href="#memories" class="nav-link">Memories</a></li>
+          <li><a href="#reasons" class="nav-link">Why you matter</a></li>
+          <li><a href="#letter" class="nav-link nav-special">My letter ♡</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow"><span class="eyebrow-line"></span> A BOND BEYOND WORDS</span>
+
+            <p class="hero-pretitle">To the woman who means so much to me...</p>
+
+            <h1>Not just a teacher.<br><em>My Mumma.</em></h1>
+
+            <p class="hero-description">
+              Sometimes life gives us people who are not connected to us
+              by blood, but somehow find a permanent place in our hearts.
+              You are that person for me.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#story" class="btn btn-primary">Read our little story <span>♡</span></a>
+              <a href="#letter" class="quiet-link">A letter for you ↓</a>
+            </div>
+
+            <div class="hero-signature">
+              <span class="signature-heart">♡</span>
+              <span>A little world created with love by Mayank</span>
+            </div>
+          </div>
+
+          <div class="hero-photo-wrap reveal">
+            <div class="hero-photo-decoration"></div>
+            <div class="hero-photo">
+              <img src="images/mumma.jpg" alt="A photograph of Mumma"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="photo-placeholder">
+                <span>✿</span>
+                <strong>Your beautiful smile</strong>
+                <small>Add a photograph as images/mumma.jpg</small>
+              </div>
+            </div>
+            <div class="photo-note">
+              <span>MY FAVOURITE PERSON</span>
+              <span>♡</span>
+            </div>
+            <div class="floating-note">
+              <span>✧</span>
+              <div>
+                <strong>Forever special</strong>
+                <small>In my little world</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom container">
+          <span>MADE WITH ALL MY HEART</span>
+          <div></div>
+          <span>SCROLL A LITTLE ↓</span>
+        </div>
+      </section>
+
+      <!-- QUOTE -->
+      <section class="quote-band">
+        <div class="container quote-band-content">
+          <span>“</span>
+          <p>Some bonds are not written in the stars. They are written in the heart.</p>
+          <span>”</span>
+        </div>
+      </section>
+
+      <!-- OUR STORY -->
+      <section class="section story-section" id="story">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow"><span class="eyebrow-line"></span> HOW IT ALL BECAME SPECIAL</span>
+            <h2>It started with a teacher.<br><em>It became something more.</em></h2>
+            <p>
+              I never planned for someone to become this important.
+              Sometimes the most beautiful bonds grow quietly, one
+              conversation and one little moment at a time.
+            </p>
+          </div>
+
+          <div class="story-layout">
+            <div class="story-art reveal">
+              <div class="story-art-inner">
+                <span class="story-art-flower">✿</span>
+                <p>Somewhere between<br>lessons and conversations,<br><em>you became family.</em></p>
+                <span class="story-art-caption">A BOND I WILL ALWAYS TREASURE</span>
+              </div>
+              <span class="story-art-sparkle sparkle-a">✧</span>
+              <span class="story-art-sparkle sparkle-b">✳</span>
+            </div>
+
+            <div class="story-text reveal">
+              <span class="handwritten">Dear Mumma,</span>
+              <h3>You became someone I could never describe with just one word.</h3>
+
+              <p>
+                You came into my life as a teacher, someone I looked up to
+                and learned from. But as time passed, our conversations
+                began to mean more to me.
+              </p>
+
+              <p>
+                I started seeing you as someone whose presence felt warm,
+                whose words mattered, and whose place in my life became
+                something very precious.
+              </p>
+
+              <p>
+                And somewhere along the way, the word <strong>"Mumma"</strong>
+                became a way of expressing a feeling that ordinary words
+                could never fully explain.
+              </p>
+
+              <div class="story-signoff">
+                <span>With a heart full of gratitude,</span>
+                <strong>Your Mayank ♡</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TIMELINE -->
+      <section class="section timeline-section">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <span class="eyebrow"><span class="eyebrow-line"></span> LITTLE MOMENTS, BIG FEELINGS</span>
+            <h2>A few things I <em>will always remember.</em></h2>
+            <p>Not every precious memory needs a photograph. Some live quietly in the heart.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <span class="timeline-dot">♡</span>
+              <div class="timeline-card">
+                <span class="timeline-number">01 — THE BEGINNING</span>
+                <h3>When we first started talking</h3>
+                <p>
+                  What began as conversations between a teacher and student
+                  slowly became a bond that I started holding very close.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-dot">✿</span>
+              <div class="timeline-card">
+                <span class="timeline-number">02 — A LITTLE WORD</span>
+                <h3>The first time you called me "beta"</h3>
+                <p>
+                  Such a small word, but it made me feel so cared for.
+                  It became one of those little things that meant more
+                  than I could explain.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-dot">✧</span>
+              <div class="timeline-card">
+                <span class="timeline-number">03 — THE MEMORIES</span>
+                <h3>Every conversation that mattered</h3>
+                <p>
+                  The advice, the laughter, the little moments and the
+                  things I learned from you — they all became part of
+                  a collection I treasure.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-dot">♡</span>
+              <div class="timeline-card">
+                <span class="timeline-number">04 — ALWAYS SPECIAL</span>
+                <h3>A place in my heart</h3>
+                <p>
+                  Whatever changes with time, I will always be grateful
+                  that I got to know someone as special as you.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- THE BETA FEELING -->
+      <section class="beta-section section">
+        <div class="container">
+          <div class="beta-card reveal">
+            <div class="beta-flower">✿</div>
+            <span class="eyebrow"><span class="eyebrow-line"></span> A LITTLE THING I KEEP IN MY HEART</span>
+            <h2>There is one little word<br>that still makes me <em>smile.</em></h2>
+
+            <div class="beta-word">"Beta" ♡</div>
+
+            <p>
+              I still remember those days when you used to call me beta.
+              Maybe it was just a simple word in an ordinary conversation
+              for you, but for me, it carried a beautiful feeling of warmth
+              and belonging.
+            </p>
+
+            <p>
+              I sometimes miss hearing it. I don't say this as a complaint,
+              Mumma, and I never want you to feel that you have to say
+              anything just because I miss it. I only wanted you to know
+              that those little moments meant a lot to me.
+            </p>
+
+            <p class="beta-ending">
+              Whether you call me beta or Monkey or simply Mayank, the respect,
+              affection and gratitude I have for you remain the same.
+            </p>
+
+            <span class="beta-heart">♡</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- REASONS -->
+      <section class="section reasons-section" id="reasons">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <span class="eyebrow"><span class="eyebrow-line"></span> A HUNDRED LITTLE FEELINGS</span>
+            <h2>Why you are so <em>special to me.</em></h2>
+            <p>
+              There are so many reasons, and I could never fit all of them
+              into one page. Here are a few from my heart.
+            </p>
+          </div>
+
+          <div class="reasons-counter reveal">
+            <span class="counter-flower">✿</span>
+            <div>
+              <strong id="reasonCount">01</strong>
+              <small>OF 20 LITTLE REASONS</small>
+            </div>
+            <span class="counter-flower">✿</span>
+          </div>
+
+          <div class="reason-display reveal">
+            <span class="reason-quote-mark">“</span>
+            <p id="reasonText">Because you became someone I can never replace.</p>
+            <span class="reason-number" id="reasonNumber">01 / 20</span>
+          </div>
+
+          <div class="reason-controls">
+            <button class="reason-btn" id="prevReason" aria-label="Previous reason">←</button>
+            <div class="reason-dots" id="reasonDots" aria-label="Reason progress"></div>
+            <button class="reason-btn" id="nextReason" aria-label="Next reason">→</button>
+          </div>
+          <p class="reason-hint">Take your time. Every little reason comes from the heart.</p>
+        </div>
+      </section>
+
+      <!-- MEMORIES -->
+      <section class="section memories-section" id="memories">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow"><span class="eyebrow-line"></span> A LITTLE MEMORY CORNER</span>
+            <h2>Moments I wish I could <em>frame forever.</em></h2>
+            <p>Add photographs or special memories here to make this corner truly yours.</p>
+          </div>
+
+          <div class="memory-grid">
+            <div class="memory-card memory-tall reveal">
+              <img src="images/memory-1.jpg" alt="A special memory"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="memory-placeholder"><span>♡</span><p>A memory to treasure</p><small>ADD YOUR PHOTO</small></div>
+              <div class="memory-caption">A MOMENT CLOSE TO MY HEART</div>
+            </div>
+
+            <div class="memory-card reveal">
+              <img src="images/memory-2.jpg" alt="A happy memory"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="memory-placeholder"><span>✿</span><p>A little happiness</p><small>ADD YOUR PHOTO</small></div>
+              <div class="memory-caption">LITTLE MOMENTS</div>
+            </div>
+
+            <div class="memory-card reveal">
+              <img src="images/memory-3.jpg" alt="A beautiful memory"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="memory-placeholder"><span>✧</span><p>Forever remembered</p><small>ADD YOUR PHOTO</small></div>
+              <div class="memory-caption">FOREVER SPECIAL</div>
+            </div>
+          </div>
+
+          <p class="memory-disclaimer">
+            Only add photographs that you both feel comfortable sharing.
+          </p>
+        </div>
+      </section>
+
+      <!-- MAIN LETTER -->
+      <section class="section letter-section" id="letter">
+        <div class="container">
+          <div class="letter-paper reveal">
+            <div class="letter-top">
+              <span>♡ A LETTER FROM MY HEART ♡</span>
+              <span>JUST FOR YOU</span>
+            </div>
+
+            <div class="letter-body">
+              <span class="letter-date">To my dearest Mumma,</span>
+
+              <h2>There are feelings<br>that words can only <em>begin to express.</em></h2>
+
+              <p>
+                I don't really know where to begin, because when it comes
+                to you, there is so much I want to say and so many feelings
+                I find difficult to put into words.
+              </p>
+
+              <p>
+                You entered my life as a teacher, but you gradually became
+                much more than that to me. You became someone I look up to,
+                someone I respect deeply, and someone I have come to think
+                of with a special kind of affection.
+              </p>
+
+              <p>
+                I call you Mumma because that word expresses something
+                beautiful in my heart. It is not about replacing anyone.
+                It is simply my way of saying that you hold a place in
+                my life that is filled with warmth, respect and love.
+              </p>
+
+              <p>
+                I remember when you used to call me beta. I still carry
+                those little moments with me. Sometimes I miss hearing
+                that word, but please never think that I am saying this
+                to make you feel bad. I understand that people, routines
+                and ways of expressing affection can change.
+              </p>
+
+              <p>
+                I don't want you to feel any pressure to be a certain way.
+                I just wanted to share a small piece of my heart with you,
+                because those moments genuinely made me happy.
+              </p>
+
+              <p>
+                Thank you for every conversation, every lesson, every
+                kind word and every little moment that made a difference.
+                Thank you for being someone I can admire and feel grateful
+                to have known.
+              </p>
+
+              <p>
+                No matter how busy life becomes or how much time passes,
+                I hope you always know that you are deeply respected and
+                appreciated. I will always wish the very best for you.
+              </p>
+
+              <p class="letter-highlight">
+                You may have many students, Mumma, but you will always
+                be one of the most special people in my story.
+              </p>
+
+              <p class="letter-closing">
+                Thank you for being you. Thank you for being my Mumma
+                in the beautiful way I understand that word.
+              </p>
+
+              <div class="letter-signature">
+                <span>With endless love and respect,</span>
+                <strong>Your Monkey ♡</strong>
+              </div>
+            </div>
+
+            <div class="letter-bottom">
+              <span>MADE WITH LOVE</span>
+              <span>♡</span>
+              <span>ALWAYS GRATEFUL</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROMISE -->
+      <section class="promise-section section">
+        <div class="container">
+          <div class="promise-content reveal">
+            <span class="promise-flower">✿</span>
+            <span class="eyebrow"><span class="eyebrow-line"></span> A PROMISE FROM MY HEART</span>
+            <h2>Some people are not just<br>part of a chapter. They become<br><em>part of the story.</em></h2>
+
+            <p>
+              I promise to always remember the kindness, the lessons and
+              the beautiful memories associated with you. I will always
+              wish you happiness, peace and success.
+            </p>
+
+            <div class="promise-seal">With love,<br><strong>Mayank</strong><br>♡</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL SCREEN -->
+      <section class="final-section">
+        <div class="container final-content reveal">
+          <span class="final-stars">✧　♡　✧</span>
+          <p class="final-kicker">ONE LAST THING, MUMMA...</p>
+          <h2>Thank you for having<br>a place in my <em>heart.</em></h2>
+          <p class="final-message">
+            You are appreciated more than these pages can ever explain.
+          </p>
+          <div class="final-heart">♡</div>
+          <p class="final-from">Always with love,<br><strong>Your Monkey</strong></p>
+          <a href="#home" class="back-home">Read it again ↑</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="#home" class="brand footer-brand">For Mumma<span>♡</span></a>
+        <p>A little place made with a lot of love.</p>
+        <span>© <span id="year"></span> Made by Monkey</span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
